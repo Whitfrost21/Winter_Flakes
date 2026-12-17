@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Salsburg</title>
+        <link rel="stylesheet" href="style.css" />
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+            integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ"
+            crossorigin="anonymous"
+        />
+    </head>
+    <body>
+        <nav class="navbar sm:navbar-expand">
+            <div
+                class="container-fluid"
+                style="display: flex; flex-direction: row-reverse"
+            >
+                <div class="drawer-body">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a
+                                class="nav-link active"
+                                aria-current="page"
+                                href="#"
+                                >Home</a
+                            >
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Courses</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Admission</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="collegetitle">
+                    <div>
+                        <img id="logo" src="logo.jpeg" alt="Logo" />
+                    </div>
+                    <div>
+                        <h1>Salsburg University</h1>
+                        <h5>Empowering Careers Through Tech</h5>
+                    </div>
+                </div>
+            </div>
+        </nav>
+        <div class="toppart">
+            <img id="collegebg" src="bg.jpg" alt="Logo" />
+            <div id="welcome">
+                <h2>Welcome to Salsburg University</h2>
+                <p style="text-align: center; width: 600px">
+                    Build your future with quality
+                    education,opportunity,industry oriented training and
+                    excellent career opportunities.
+                </p>
+                <button type="button">Apply for Addmission</button>
+            </div>
+        </div>
+        <section class="courses-section">
+            <h2>Our Courses</h2>
+            <p class="subtitle">
+                Explore our professional training programs and career-oriented
+                courses.
+            </p>
+
+            <div class="cards-container">
+                <div class="course-card">
+                    <div class="course-icon">💻</div>
+                    <h3>CDAC Courses</h3>
+                    <p>
+                        Professional postgraduate diploma programs designed to
+                        develop advanced IT skills and prepare students for
+                        careers in the software industry.
+                    </p>
+                </div>
+
+                <div class="course-card">
+                    <div class="course-icon">🎓</div>
+                    <h3>Internship Courses</h3>
+                    <p>
+                        Gain practical industry experience through hands-on
+                        projects, technical training and real-world application
+                        development.
+                    </p>
+                </div>
+
+                <div class="course-card">
+                    <div class="course-icon">📚</div>
+                    <h3>Modular Courses</h3>
+                    <p>
+                        Learn specific technologies and programming skills
+                        through short-term, focused training programs designed
+                        for professional development.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <div class="enquiry-header">
+            <h2>Admission Enquiry</h2>
+            <p>Fill out the form below to enquire about admissions.</p>
+        </div>
+
+        <div class="form-card">
+            <form action="#" method="post">
+                <div class="form-group">
+                    <label for="fullName">Full Name</label>
+                    <input
+                        type="text"
+                        id="fullName"
+                        name="fullName"
+                        placeholder="Enter your full name"
+                        required
+                    />
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Enter your email"
+                        required
+                    />
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input
+                        type="tel"
+                        id="phone"
+                        name="phone"
+                        placeholder="Enter your phone number"
+                        required
+                    />
+                </div>
+
+                <div class="form-group">
+                    <label for="course">Select Course</label>
+                    <select id="course" name="course" required>
+                        <option value="" disabled selected>
+                            -- Select a Course --
+                        </option>
+                        <option value="cdac">CDAC Courses</option>
+                        <option value="internship">Internship Courses</option>
+                        <option value="modular">Modular Courses</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="address">Address</label>
+                    <textarea
+                        id="address"
+                        name="address"
+                        placeholder="Enter your address"
+                        required
+                    ></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">Submit Enquiry</button>
+            </form>
+        </div>
+    </body>
+</html>
